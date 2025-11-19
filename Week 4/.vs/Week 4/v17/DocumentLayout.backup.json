@@ -1,0 +1,218 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Week 4\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D5E50DF9-3BA9-4B8E-8866-5ED093C7140E}|..\\task 6\\Task 6.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 6\\task 6.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D5E50DF9-3BA9-4B8E-8866-5ED093C7140E}|..\\task 6\\Task 6.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 6\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFF556A-3D72-4740-86D7-87F94B140247}|..\\Task 5\\Task 5.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFF556A-3D72-4740-86D7-87F94B140247}|..\\Task 5\\Task 5.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 5\\book record.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EFF556A-3D72-4740-86D7-87F94B140247}|..\\Task 5\\Task 5.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 5\\daytype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D0639FB-ADA1-4F4F-9C0F-4277DDBC47A7}|..\\Task 4\\Task 4.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6D0639FB-ADA1-4F4F-9C0F-4277DDBC47A7}|..\\Task 4\\Task 4.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 4\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E67018F-FE52-4D8F-874D-1337986988C4}|..\\Task 3\\Task 3.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2E67018F-FE52-4D8F-874D-1337986988C4}|..\\Task 3\\Task 3.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 3\\parameterdemo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B992C300-6C79-4A13-8F24-DB647B1C776A}|..\\Task 2\\Task 2.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B992C300-6C79-4A13-8F24-DB647B1C776A}|..\\Task 2\\Task 2.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\task 2\\calculator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01846ADA-170E-496C-857B-0BF827DCBC83}|Task 1.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\week 4\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01846ADA-170E-496C-857B-0BF827DCBC83}|Task 1.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{01846ADA-170E-496C-857B-0BF827DCBC83}|Task 1.csproj|e:\\bit\\third_year\\fifth_semester\\application development\\code\\workshop\\week 4\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{01846ADA-170E-496C-857B-0BF827DCBC83}|Task 1.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Task 6.csproj",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\task 6\\Task 6.csproj",
+              "RelativeDocumentMoniker": "..\\task 6\\Task 6.csproj",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\task 6\\Task 6.csproj",
+              "RelativeToolTip": "..\\task 6\\Task 6.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-18T03:25:52.058Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Book Record.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 5\\Book Record.cs",
+              "RelativeDocumentMoniker": "..\\Task 5\\Book Record.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 5\\Book Record.cs",
+              "RelativeToolTip": "..\\Task 5\\Book Record.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:20:29.358Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DayType.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 5\\DayType.cs",
+              "RelativeDocumentMoniker": "..\\Task 5\\DayType.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 5\\DayType.cs",
+              "RelativeToolTip": "..\\Task 5\\DayType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:20:12.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Player.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 4\\Player.cs",
+              "RelativeDocumentMoniker": "..\\Task 4\\Player.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 4\\Player.cs",
+              "RelativeToolTip": "..\\Task 4\\Player.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:17:00.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ParameterDemo.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 3\\ParameterDemo.cs",
+              "RelativeDocumentMoniker": "..\\Task 3\\ParameterDemo.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 3\\ParameterDemo.cs",
+              "RelativeToolTip": "..\\Task 3\\ParameterDemo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA8wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:14:57.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Calculator.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 2\\Calculator.cs",
+              "RelativeDocumentMoniker": "..\\Task 2\\Calculator.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 2\\Calculator.cs",
+              "RelativeToolTip": "..\\Task 2\\Calculator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:10:25.287Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\task 6\\Program.cs",
+              "RelativeDocumentMoniker": "..\\task 6\\Program.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\task 6\\Program.cs",
+              "RelativeToolTip": "..\\task 6\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAA+wAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:08:30.105Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 5\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Task 5\\Program.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 5\\Program.cs",
+              "RelativeToolTip": "..\\Task 5\\Program.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAQwCgAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:07:45.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 4\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Task 4\\Program.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 4\\Program.cs",
+              "RelativeToolTip": "..\\Task 4\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:07:33.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 3\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Task 3\\Program.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 3\\Program.cs",
+              "RelativeToolTip": "..\\Task 3\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBQAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:07:20.097Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 2\\Program.cs",
+              "RelativeDocumentMoniker": "..\\Task 2\\Program.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Task 2\\Program.cs",
+              "RelativeToolTip": "..\\Task 2\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBQAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:05:21.233Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "student.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Week 4\\student.cs",
+              "RelativeDocumentMoniker": "student.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Week 4\\student.cs",
+              "RelativeToolTip": "student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T03:01:37.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Week 4\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "E:\\BIT\\Third_Year\\Fifth_Semester\\Application Development\\code\\Workshop\\Week 4\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T02:58:11.687Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
